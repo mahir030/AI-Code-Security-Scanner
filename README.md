@@ -69,21 +69,6 @@ Although many languages work well, results may vary depending on the language an
 
 ---
 
-# Project Structure
-
-```
-AI-Code-Security-Scanner/
-
-├── scanner.py
-├── vulnerable.py
-├── requirements.txt
-├── .env
-├── .env.example
-├── .gitignore
-└── README.md
-```
-
----
 
 # Requirements
 
@@ -151,7 +136,8 @@ You can copy from:
 
 # Getting a Gemini API Key
 
-1. Visit Google AI Studio.
+
+1. Visit Google AI Studio ( https://aistudio.google.com/ )
 2. Create an API key.
 3. Copy the key.
 4. Paste it inside `.env`.
@@ -231,62 +217,7 @@ Install them using
 pip install -r requirements.txt
 ```
 
----
 
-# Error Handling
-
-The scanner currently checks for:
-
-- Missing API key
-- Missing source file
-
-Future versions will include:
-
-- API rate limit handling
-- Invalid file types
-- Large file detection
-- Timeout handling
-
----
-
-# Limitations
-
-Current version scans:
-
-- One file at a time
-
-Current version does not yet support:
-
-- Entire project scanning
-- Directory scanning
-- PDF reports
-- HTML reports
-- SARIF export
-- OWASP mapping
-- CVE lookup
-- Static code parsing
-- Offline scanning
-
-These features are planned for future releases.
-
----
-
-# Roadmap
-
-Planned improvements
-
-- Directory scanning
-- Multi-file analysis
-- Language detection
-- Static analysis engine
-- Report generation (PDF/HTML)
-- SARIF support
-- Risk score
-- Rule engine
-- CI/CD integration
-- Docker support
-- GitHub Action
-- Local LLM support
 
 ---
 
