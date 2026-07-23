@@ -12,6 +12,14 @@ The scanner reads a source code file, sends it to Gemini for analysis, and produ
 
 ---
 
+
+# 💡 Is the Gemini API free?
+Yes! The Gemini API has a generous free tier that's more than enough for this project. You won't need a credit card to get started.
+
+
+# 💡 Why Gemini for security?
+Gemini is trained on millions of code examples and security patterns. It can spot vulnerabilities that simple pattern matching misses - like context-dependent SQL injection or subtle cryptographic weaknesses. Professional security tools use similar AI models to augment static analysis.
+
 # Features
 
 - AI-powered code security analysis
