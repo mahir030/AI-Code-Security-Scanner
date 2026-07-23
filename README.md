@@ -166,12 +166,6 @@ Example
 python scanner.py vulnerable.py
 ```
 
-Another example
-
-```bash
-python scanner.py app.py
-```
-
 ---
 
 # Example Output
@@ -218,13 +212,6 @@ cursor.execute(
 - python-dotenv
 - google-genai
 - colorama
-
-Install them using
-
-```bash
-pip install -r requirements.txt
-```
-
 
 
 ---
