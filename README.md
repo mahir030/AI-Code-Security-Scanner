@@ -14,7 +14,7 @@ The scanner reads a source code file, sends it to Gemini for analysis, and produ
 
 # Features
 
-- AI-powered code analysis
+- AI-powered code security analysis
 - Fast command-line interface
 - Colored severity output
 - Simple setup
