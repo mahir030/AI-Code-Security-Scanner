@@ -229,17 +229,6 @@ Always manually verify findings before applying fixes in production environments
 
 ---
 
-# License
-
-Choose a license before publishing.
-
-Examples:
-
-- MIT
-- Apache 2.0
-- GPL v3
-
----
 
 # Author
 
